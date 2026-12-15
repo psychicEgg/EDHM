@@ -1,7 +1,7 @@
 # EDHM
 ## **Elite Dangerous HUD Mod**
 
-<ins>**ALERT 20 October 2026:**</ins> New Version of EDHM for Elite Dangerous v4.4.2.0 *(Odyssey & Horizons Live)* !
+<ins>**ALERT 16 December 2026:**</ins> New Version of EDHM for Elite Dangerous v4.5.0.1 *(Odyssey & Horizons Live)* !
 
 NOTE: Since game update U4.4.0.x (Operations), the DSS no longer displays a heatmap to locate biological signals, it now shows a single, uniform color, so the 3PMod Biome Overlay has been removed as it is now useless or incompatible. Please remember to remove this 3PMod from your installation.
 
@@ -22,6 +22,8 @@ Unlike modifying the Color Matrix in the `GraphicsConfigurationOverride.xml` fil
 Since EDHM is a third-party mod, it can happen that certain game updates break it, resulting in the original color being displayed for the affected elements, but the game will continue to work and an EDHM update will arrive in the next few hours, or even days for the most important updates.
 
 EDHM and its 3PMods are developed and works with Windows 10/11. EDHM **can** work correctly with most Linux distributions.
+
+EDHM *(and its 3PMods)* was developed and tested as the sole installed mod. Please be aware that installing additional mods is done at your own risk, as they may interfere with the proper functioning of EDHM.
 
 [ProbabilityEngineer](https://github.com/ProbabilityEngineer) offers a solution for running EDHM and [EDHM_UI](https://github.com/BlueMystical/EDHM_UI/releases) on Mac/Crossover, see [EDHM-UI-Mac Github](https://github.com/ProbabilityEngineer/EDHM-UI-Mac).
 
@@ -226,7 +228,7 @@ o7
 ---
 ---
 
-EDHM is NOT Open Source.
+EDHM is NOT Open Source, please review its [License](https://github.com/psychicEgg/EDHM/blob/main/LICENSE.md).
 
 The source code is intentionally obfuscated to prevent access to the internal mechanisms that could be used to implement modifications that do not comply with the Frontier rules.
 
