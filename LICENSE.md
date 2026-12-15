@@ -10,11 +10,16 @@ This license applies **only to the code and contributions made by `Fred89210`** 
 You are allowed to:
 - Download, view, and use `Fred89210`'s code personally and non-commercially.
 
-You are not allowed to:
-- Modify, redistribute, or reuse `Fred89210`’s contributions in other projects without explicit written permission.
+You are NOT allowed to:
+- Modify, redistribute, re-host, reuse, or incorporate `Fred89210`’s contributions in other projects without explicit written permission.
+- Reverse engineer, decompile, or disassemble `Fred89210`'s contributions without explicit written permission.
 - Use `Fred89210`’s contributions for commercial purposes.
 
-Permission to reuse, modify, or integrate `Fred89210`’s code in other projects may be granted **on request**, but may be **revoked at any time**, for any reason, at the author's discretion.
+Additional restrictions:
+- Creating derivative projects, alternative versions, or independent distributions based on `Fred89210`'s contributions is strictly prohibited without explicit written permission.
+- These restrictions apply regardless of whether the resulting project is public, private, free, or paid.
+
+Permission to reuse, modify, integrate or reverse engineer `Fred89210`’s code in other projects may be granted **on request**, which must be made in writing, but may be **revoked at any time**, for any reason, at the author's discretion.
 
 ---
 
@@ -38,7 +43,7 @@ As such, under copyright law, **all rights are reserved** by default.
 
 The original author (`psychicEgg`) allowed reuse of **his** code in the context of the EDHM_UI project.
 
-Accordingly, **`psychicEgg` retains full ownership of his contributions**, and no redistribution, modification, or reuse is allowed without his direct consent.
+Accordingly, **`psychicEgg` retains full ownership of his contributions**, and no redistribution, modification, reuse or reverse engineer is allowed without his direct consent.
 
 ---
 
