@@ -1,10 +1,13 @@
-# Elite Dangereuse Tools v1.0.0 for Elite Dangerous 4.4.1.1
+# Elite Dangereuse Tools v1.2.0 for Elite Dangerous 4.5.0.1
 
 ### by Fred89210<br><br>
 
-**-- Ready for Elite Dangerous 4.4.1.1 --**<br><br>
+**-- Fixed for Elite Dangerous 4.5.0.1 --**<br><br>
 
 **Release Notes:**
+- Fix for Elite Dangerous 4.5.0.1
+
+**Previous versions:**
 - First Release
 
 -------------------------------------------------------------------------

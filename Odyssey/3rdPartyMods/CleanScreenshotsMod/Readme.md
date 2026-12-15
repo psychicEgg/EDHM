@@ -1,16 +1,17 @@
-# Clean Screenshots Mod v1.103.1 for Elite Dangerous 4.4.2.0
+# Clean Screenshots Mod v1.104.0 for Elite Dangerous 4.5.0.1
 
 ### by Fred89210<br><br>
 
-**-- Ready for Elite Dangerous 4.4.2.0 --**<br><br>
+**-- Fixed for Elite Dangerous 4.5.0.1 --**<br><br>
 
 **Release Notes:**
+- Fix for Elite Dangerous 4.5.0.1
+
+**Previous versions:**
 - Added an option to manage holograms in Rhino separately
 - Fix No Hologram with Freecam Option when in a Station
 - Rhino Detection now takes place in EDHM rather than in 3PMod
 - Replacement of the Show Status mechanism with a more conventional solution *(for the user the operation remains the same)*
-
-**Previous versions:**
 - Added several Keys and Combinations for Keybinds
 - Added options to automatically hide all holograms when in SRV, on foot, or using the free camera to keep holograms only when they are useful.
 - Improvement for EDHM-UI v3

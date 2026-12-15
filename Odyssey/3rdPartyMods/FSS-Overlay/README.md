@@ -1,15 +1,16 @@
-# FSS Overlay v1.102.2 for Elite Dangerous 4.4.2.0
+# FSS Overlay v1.103.0 for Elite Dangerous 4.5.0.1
 
 ### by psychicEgg and Parduz
 *Maintained by Fred89210*<br><br>
 
-**-- Ready for Elite Dangerous 4.4.2.0 --**<br><br>
+**-- Fixed for Elite Dangerous 4.5.0.1 --**<br><br>
 
 **Release Notes:**
-- Added several Keys and Combinations for Keybinds
-- Updated Russian Version Overlay by RetroPaladin
+- Fixed for Elite Dangerous 4.5.0.1
 
 **Previous versions:**
+- Added several Keys and Combinations for Keybinds
+- Updated Russian Version Overlay by RetroPaladin
 - New Russian Version Overlay by RetroPaladin
 - Fixed For Elite Dangerous 4.2.0.2
 - Improvement for EDHM-UI v3

@@ -1,18 +1,18 @@
-# Hyperspace Mod v1.105.0 for Elite Dangerous 4.4.2.0
+# Hyperspace Mod v1.106.0 for Elite Dangerous 4.5.0.1
 
 ### by Fred89210<br><br>
 
-**-- Ready for Elite Dangerous 4.4.2.0 --**<br><br>
+**-- Fixed for Elite Dangerous 4.5.0.1 --**<br><br>
 
 **Release Notes:**
+- Fix for Elite Dangerous 4.5.0.1
+
+**Previous versions:**
 - Add Two new options for adjusting the intensity of various Hyperspace Tunnel Effects, allowing for customization of the animation *(see the second video for some examples)*
   - The `Extra Dark` Mode option has been removed, as setting the new `Hyperspace Dust Intensity` option to 0 achieves the same result
 - Fix Hyperdiction Dectection
 - Add an Extra Safety Measure to affect only Hyperspace Jump in Ship
 - Starting with this version (v1.105.0), the Plugin includes Shaders, therefore you must **Close the Game** to install it otherwise the Mod will not work correctly
-
-
-**Previous versions:**
 - Now the Cockpit Lighting is separate from the HUD, so it's possible to turn one off and keep the other on
 - Minor change to improve compatibility with other 3PMods
 - Added several Keys and Combinations for Keybinds
