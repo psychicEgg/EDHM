@@ -1,4 +1,4 @@
-# No Message Box Mod v1.103.0 for Elite Dangerous 4.5.0.1
+# No Message Box Mod v1.103.1 for Elite Dangerous 4.5.0.1
 
 ### by Fred89210<br><br>
 
@@ -6,7 +6,6 @@
 
 **Release Notes:**
 - Fix for Elite Dangerous 4.5.0.1
-- Simplification of the mechanism by using the existing EDHM conditions
 
 **Previous versions:**
 - Added several Keys and Combinations for Keybinds

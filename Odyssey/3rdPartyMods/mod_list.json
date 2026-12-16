@@ -78,14 +78,14 @@
    },
    {
       "mod_name":"No Message Box Mod",
-      "description":"This Mod Controls the Message Boxes.<br>For Elite Dangerous 4.5.0.1. v1.103.0",
+      "description":"This Mod Controls the Message Boxes.<br>For Elite Dangerous 4.5.0.1. v1.103.1",
       "author":"Fred89210",
-      "mod_version":"1.103.0",
+      "mod_version":"1.103.1",
       "file": "NoMessageBox.ini",
       "read_me": "<h4 align='center'><a href='https://github.com/psychicEgg/EDHM/tree/main/Odyssey/3rdPartyMods/NoMessageBox' target='_blank'><b>No Message Box Mod</b></a></h4><p align='center'>By <a href='https://inara.cz/elite/cmdr/313317/' target='_blank'>Fred89210</a></p><br><p align='left'>When you are in Ship or SRV, this Mod allows you to Hide the Message Boxes that appear in the Lower Right Corner, such as when Creating a Route.</p><p align='left'>Other Message Boxes, such as when you are On Foot or those in the Menus, will still be displayed.</p><p align='left'>Fly Safe and Fly Fast. o7</p><p align='center'><img src='https://i.ibb.co/gshFxZ4/No-Message-Box.jpg' alt='Preview' style='max-width:100%; height:auto;'/></p>",
-      "download_url":"https://github.com/psychicEgg/EDHM/raw/main/Odyssey/3rdPartyMods/NoMessageBox/No_Message_Box_Mod_ED4.5.0.1_v1.103.0.zip",
+      "download_url":"https://github.com/psychicEgg/EDHM/raw/main/Odyssey/3rdPartyMods/NoMessageBox/No_Message_Box_Mod_ED4.5.0.1_v1.103.1.zip",
       "thumbnail_url":"https://i.ibb.co/G3vdjQQx/No-Message-Box.png",
-      "changelog":"- Fix For Elite Dangerous 4.5.0.1<br>- Simplification of the mechanism by using the existing EDHM conditions"
+      "changelog":"- Fix For Elite Dangerous 4.5.0.1"
    },
    {
       "mod_name":"Odyssey Key Bindings",
