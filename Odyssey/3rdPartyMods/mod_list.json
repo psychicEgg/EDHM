@@ -56,14 +56,14 @@
    },
    {
       "mod_name":"No External HUD Mod",
-      "description":"This Mod Controls the External HUD.<br>For Elite Dangerous 4.5.0.1. v1.102.1",
+      "description":"This Mod Controls the External HUD.<br>For Elite Dangerous 4.5.0.2. v1.103.0",
       "author":"Fred89210",
-      "mod_version":"1.102.1",
+      "mod_version":"1.103.0",
       "file": "NoExternalHUD.ini",
       "read_me": "<h4 align=center><b>No External HUD Mod</b></h4><p align=center>By <a href='https://inara.cz/elite/cmdr/313317/' target='_blank'>Fred89210</a></p><br><p align=left>This mod allows you to disable HUD elements that are located outside the ship.</p><p align=left>Fly Safe. o7</p><p align='center'><a href='https://raw.githubusercontent.com/psychicEgg/EDHM/refs/heads/main/Odyssey/3rdPartyMods/NoExternalHUD/Resources/NoExternalHUDCompare.jpg' target='_blank'>Preview</a></p><p align='center'><img src='https://i.ibb.co/7txFNHds/No-External-HUD.jpg' alt='Preview' style='max-width:100%; height:auto;'/></p>",
-      "download_url":"https://github.com/psychicEgg/EDHM/raw/main/Odyssey/3rdPartyMods/NoExternalHUD/No_External_HUD_Mod_ED4.3.1.0_v1.102.1.zip",
+      "download_url":"https://github.com/psychicEgg/EDHM/raw/main/Odyssey/3rdPartyMods/NoExternalHUD/No_External_HUD_Mod_ED4.5.0.2_v1.103.0.zip",
       "thumbnail_url":"https://i.ibb.co/pvwSRDnG/No-External-HUD.png",
-      "changelog":"- Added several Keys and Combinations for Keybinds<br>- Ready For Elite Dangerous 4.5.0.1"
+      "changelog":"- Global Improvement<br>- Ready For Elite Dangerous 4.5.0.2"
    },
    {
       "mod_name":"No FID Mod",

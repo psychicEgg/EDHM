@@ -1,10 +1,13 @@
-# No External HUD Mod v1.102.1 for Elite Dangerous 4.5.0.1
+# No External HUD Mod v1.103.0 for Elite Dangerous 4.5.0.2
 
 ### by Fred89210<br><br>
 
-**-- Ready for Elite Dangerous 4.5.0.1 --**<br><br>
+**-- Ready for Elite Dangerous 4.5.0.2 --**<br><br>
 
 **Release Notes:**
+- Global Improvement
+
+**Previous versions:**
 - Added several Keys and Combinations for Keybinds
 - Initial Release
 
